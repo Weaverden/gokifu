@@ -1,8 +1,12 @@
 version:0
+string|diag_back|QmFjaw==
+string|diag_black_to_play|QmxhY2sgdG8gcGxheQ==
+string|diag_failed|Q291bGQgbm90IHJlY29nbml6ZSB0aGUgYm9hcmQ=
+string|diag_game_name|UG9zaXRpb24=
+string|diag_recognize|UmVjb2duaXpl
+string|diag_white_to_play|V2hpdGUgdG8gcGxheQ==
 string|lib_black|QmxhY2s=
 string|lib_change_filter|Q2hhbmdlIHRoZSBmaWx0ZXI=
-string|lib_cloud_delete_message|SXQgd2lsbCBiZSByZW1vdmVkIGZyb20geW91ciBZYW5kZXguRGlzayBhbmQgZnJvbSB5b3VyIG90aGVyIGRldmljZXMgb24gdGhlIG5leHQgc3luYy4=
-string|lib_cloud_delete_title|RGVsZXRlIGZyb20gdGhlIGNsb3VkIHRvbz8=
 string|lib_create|Q3JlYXRl
 string|lib_delete_folder_blocked_message|Rm9sZGVyIOKAnCUxJHPigJ0gY29udGFpbnMgJTIkcy4gQ2Fubm90IGRlbGV0ZSDigJQgbW92ZSBvciBkZWxldGUgdGhlIGNvbnRlbnRzIGZpcnN0Lg==
 string|lib_delete_folder_blocked_title|Q2Fubm90IGRlbGV0ZQ==
@@ -13,7 +17,6 @@ string|lib_delete_game_title|RGVsZXRlIGdhbWU/
 string|lib_delete|RGVsZXRl
 string|lib_empty_hint|Q3JlYXRlIHlvdXIgZmlyc3QgZ2FtZSB3aXRoIHRoZSBidXR0b24gYWJvdmU=
 string|lib_empty|Tm90aGluZyB5ZXQ=
-string|lib_filter_count|RmlsdGVyIMK3ICUxJGQ=
 string|lib_filter_no_data|Tm8gZGF0YSB0byBmaWx0ZXI=
 string|lib_filter_player|UGxheWVy
 string|lib_filter_reset|UmVzZXQ=
@@ -30,11 +33,14 @@ string|lib_games_count_filtered|R2FtZXMgKCUxJGQgb2YgJTIkZCk=
 string|lib_games_header|R2FtZXM=
 string|lib_import_added|R2FtZXMgYWRkZWQ6ICUxJGQu
 string|lib_import_already_exists|R2FtZSBhbHJlYWR5IGV4aXN0cw==
+string|lib_import_camera|UG9zaXRpb24gZnJvbSBjYW1lcmE=
 string|lib_import_files|SW1wb3J0IGZpbGVz
 string|lib_import_folder|SW1wb3J0IGZvbGRlcg==
 string|lib_import_more|4oCmJTEkZCBtb3Jl
+string|lib_import_position|UG9zaXRpb24gZnJvbSBpbWFnZQ==
 string|lib_import_sgf|U0dGIGltcG9ydA==
 string|lib_import_skipped|CgpTa2lwcGVkIChhbHJlYWR5IHByZXNlbnQsIGZpcnN0IDUwIG1vdmVzIG1hdGNoKSDigJQgJTEkZDoK
+string|lib_import_title|SW1wb3J0
 string|lib_loose_games|Tm8gZm9sZGVy
 string|lib_move_here|aGVyZQ==
 string|lib_move_to_folder_title|TW92ZSDigJwlMSRz4oCdIHRvIGZvbGRlcg==
@@ -58,6 +64,5 @@ string|lib_round|cm91bmQgJTEkcw==
 string|lib_sort_date|RGF0ZQ==
 string|lib_sort_name|TmFtZQ==
 string|lib_table|dGFibGUgJTEkcw==
-string|lib_title|TGlicmFyeQ==
 string|lib_tournaments_header|VG91cm5hbWVudHM=
 string|lib_white|V2hpdGU=

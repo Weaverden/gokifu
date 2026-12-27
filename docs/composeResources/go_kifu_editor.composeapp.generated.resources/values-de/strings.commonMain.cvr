@@ -5,7 +5,7 @@ string|done|RmVydGln
 string|method_points|UHVua3Rl
 string|method_resign|QXVmZ2FiZQ==
 string|method_time|WmVpdA==
-string|result_draw|VW5lbnRzY2hpZWRlbg==
+string|result_draw|UmVtaXM=
 string|save|U3BlaWNoZXJu
 string|score_apply_estimate|U2Now6R0enVuZyDDvGJlcm5laG1lbg==
 string|score_auto_estimate|QXV0b21hdGlzY2hlIFNjaMOkdHp1bmc=
@@ -16,10 +16,7 @@ string|score_estimate_territory|TmFjaCBHZWJpZXQ6ICUxJHMgKERhbWUgJTIkZCk=
 string|score_final_result|RW5kZXJnZWJuaXMgKGJlYXJiZWl0YmFyKQ==
 string|score_manual_result|RXJnZWJuaXMgKG1hbnVlbGwp
 string|score_margin_default|MCw1
-string|score_margin_placeholder|ei4gQi4gNyw1
-string|score_margin_unit|UHVua3Rl
 string|score_placeholder|ei4gQi4gQiszLjU=
-string|score_sgf_hint|U0dGLUZvcm1hdDogQitSIChBdWZnYWJlKSwgVyszLjUgKFB1bmt0ZSksIEIrVCAoWmVpdCksIERyYXcu
 string|score_title|QXVzesOkaGx1bmc=
 string|score_white_plus|V2Vpw58gKyUxJHM=
 string|stats_as_black|4pqrIGFscyBTY2h3YXJ6

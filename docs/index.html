@@ -24,6 +24,22 @@
     </style>
 </head>
 <body>
+    <script>
+        // Язык, выбранный в настройках. Compose берёт язык текстов из браузера и другого способа задать его
+        // не даёт, поэтому подменяем ответ браузера до запуска приложения. Настоящий язык сохраняем: по нему
+        // приложение определяет язык «как в системе» и страну.
+        (function () {
+            window.__gokifuDeviceLanguage = navigator.language;
+            var выбран = null;
+            try { выбран = localStorage.getItem('gokifu.setting.appLanguage'); } catch (_) { /* нет доступа */ }
+            if (!выбран || выбран === 'system') return;
+            try {
+                Object.defineProperty(navigator, 'language', { configurable: true, get: function () { return выбран; } });
+                Object.defineProperty(navigator, 'languages', { configurable: true, get: function () { return [выбран]; } });
+                document.documentElement.lang = выбран;
+            } catch (_) { /* останется язык браузера */ }
+        })();
+    </script>
     <script src="gokifu.js"></script>
     <script>
         // Service worker предзагружает весь app-shell + ресурсы при установке — приложение
@@ -82,13 +98,13 @@
                         var m = текст.match(/CACHE\s*=\s*'([^']+)'/);
                         if (!m) return;
                         var выложена = m[1];
-                        return caches.keys().then(function (наши) {
+                        return caches.keys().then(function (все) {
+                            // Кэш шрифтов живёт отдельно и к версии приложения отношения не имеет.
+                            var наши = все.filter(function (k) { return k.indexOf('gokifu-') === 0; });
                             // Заодно подчищаем кэши прежних версий: обычно их убирает сам service
                             // worker при активации, но если он не активировался (мы уже на нём),
                             // мусор остаётся и зря занимает место в браузере.
-                            наши.filter(function (k) {
-                                return k.indexOf('gokifu-') === 0 && k !== выложена;
-                            }).forEach(function (k) { caches.delete(k); });
+                            наши.filter(function (k) { return k !== выложена; }).forEach(function (k) { caches.delete(k); });
 
                             if (наши.indexOf(выложена) >= 0) return;      // мы на актуальной версии
                             if (наши.length === 0) return;                // ещё ничего не кэшировали

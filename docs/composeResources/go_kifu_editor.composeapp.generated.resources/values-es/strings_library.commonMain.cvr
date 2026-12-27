@@ -1,8 +1,12 @@
 version:0
+string|diag_back|QXRyw6Fz
+string|diag_black_to_play|SnVlZ2FuIG5lZ3Jhcw==
+string|diag_failed|Tm8gc2UgcHVkbyByZWNvbm9jZXIgZWwgdGFibGVybw==
+string|diag_game_name|UG9zaWNpw7Nu
+string|diag_recognize|UmVjb25vY2Vy
+string|diag_white_to_play|SnVlZ2FuIGJsYW5jYXM=
 string|lib_black|TmVncmFz
 string|lib_change_filter|Q2FtYmlhIGVsIGZpbHRybw==
-string|lib_cloud_delete_message|TGEgcGFydGlkYSBzZSBlbGltaW5hcsOhIGRlIHR1IFlhbmRleC5EaXNrIHkgZGUgdHVzIG90cm9zIGRpc3Bvc2l0aXZvcyBlbiBsYSBwcsOzeGltYSBzaW5jcm9uaXphY2nDs24u
-string|lib_cloud_delete_title|wr9FbGltaW5hciB0YW1iacOpbiBkZSBsYSBudWJlPw==
 string|lib_create|Q3JlYXI=
 string|lib_delete_folder_blocked_message|TGEgY2FycGV0YSDCqyUxJHPCuyBjb250aWVuZSAlMiRzLiBObyBzZSBwdWVkZSBlbGltaW5hciDigJQgbXVldmUgbyBlbGltaW5hIGVsIGNvbnRlbmlkbyBwcmltZXJvLg==
 string|lib_delete_folder_blocked_title|Tm8gc2UgcHVlZGUgZWxpbWluYXI=
@@ -13,7 +17,6 @@ string|lib_delete_game_title|wr9FbGltaW5hciBsYSBwYXJ0aWRhPw==
 string|lib_delete|RWxpbWluYXI=
 string|lib_empty_hint|Q3JlYSB0dSBwcmltZXJhIHBhcnRpZGEgY29uIGVsIGJvdMOzbiBkZSBhcnJpYmE=
 string|lib_empty|QcO6biBuYWRh
-string|lib_filter_count|RmlsdHJvIMK3ICUxJGQ=
 string|lib_filter_no_data|Tm8gaGF5IGRhdG9zIHBhcmEgZmlsdHJhcg==
 string|lib_filter_player|SnVnYWRvcg==
 string|lib_filter_reset|UmVzdGFibGVjZXI=
@@ -30,11 +33,14 @@ string|lib_games_count_filtered|UGFydGlkYXMgKCUxJGQgZGUgJTIkZCk=
 string|lib_games_header|UGFydGlkYXM=
 string|lib_import_added|UGFydGlkYXMgYcOxYWRpZGFzOiAlMSRkLg==
 string|lib_import_already_exists|TGEgcGFydGlkYSB5YSBleGlzdGU=
+string|lib_import_camera|UG9zaWNpw7NuIGRlc2RlIGPDoW1hcmE=
 string|lib_import_files|SW1wb3J0YXIgYXJjaGl2b3M=
 string|lib_import_folder|SW1wb3J0YXIgY2FycGV0YQ==
 string|lib_import_more|4oCmJTEkZCBtw6Fz
+string|lib_import_position|UG9zaWNpw7NuIGRlc2RlIGltYWdlbg==
 string|lib_import_sgf|SW1wb3J0YXIgU0dG
 string|lib_import_skipped|CgpPbWl0aWRhcyAoeWEgZXhpc3RlbnRlcywgY29pbmNpZGVuIGxhcyBwcmltZXJhcyA1MCBqdWdhZGFzKSDigJQgJTEkZDoK
+string|lib_import_title|SW1wb3J0YXI=
 string|lib_loose_games|U2luIGNhcnBldGE=
 string|lib_move_here|YXF1w60=
 string|lib_move_to_folder_title|TW92ZXIgwqslMSRzwrsgYSBsYSBjYXJwZXRh
@@ -58,6 +64,5 @@ string|lib_round|cm9uZGEgJTEkcw==
 string|lib_sort_date|RmVjaGE=
 string|lib_sort_name|Tm9tYnJl
 string|lib_table|bWVzYSAlMSRz
-string|lib_title|QmlibGlvdGVjYQ==
 string|lib_tournaments_header|VG9ybmVvcw==
 string|lib_white|QmxhbmNhcw==

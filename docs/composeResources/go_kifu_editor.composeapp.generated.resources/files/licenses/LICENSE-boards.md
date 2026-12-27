@@ -20,11 +20,8 @@
 | 14 | SabakiThemes | `sakura.png` | 848×909 |
 | 15 | SabakiThemes | `shell-slate-hard.png` | 848×909 |
 | 16 | SabakiThemes | `shell-slate.png` | 848×909 |
-| 17 | SabakiThemes | `sumire.png` | 848×909 |
 | 18 | SabakiThemes | `yuki.png` | 848×909 |
 | 19 | SabakiThemes | `yunzi-hard.png` | 848×909 |
-| 20 | SabakiThemes | `yunzi.png` | 848×909 |
-| 21 | SabakiThemes | `yunzi2.png` | 848×909 |
 | 22 | KaTrain | `board_old.png` | 900×900 |
 | 23 | Upsided's Sabaki Themes | `baduktv.png` | 1024×1024 |
 | 24 | Upsided's Sabaki Themes | `happy.png` | 1024×1024 |

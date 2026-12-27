@@ -16,10 +16,7 @@ string|score_estimate_territory|QnkgdGVycml0b3J5OiAlMSRzIChkYW1lICUyJGQp
 string|score_final_result|RmluYWwgcmVzdWx0IChlZGl0YWJsZSk=
 string|score_manual_result|UmVzdWx0IChtYW51YWwp
 string|score_margin_default|MC41
-string|score_margin_placeholder|ZS5nLiA3LjU=
-string|score_margin_unit|cG9pbnRz
 string|score_placeholder|ZS5nLiBCKzMuNQ==
-string|score_sgf_hint|U0dGIGZvcm1hdDogQitSIChyZXNpZ24pLCBXKzMuNSAocG9pbnRzKSwgQitUICh0aW1lKSwgRHJhdy4=
 string|score_title|U2NvcmU=
 string|score_white_plus|V2hpdGUgKyUxJHM=
 string|stats_as_black|4pqrIGFzIEJsYWNr

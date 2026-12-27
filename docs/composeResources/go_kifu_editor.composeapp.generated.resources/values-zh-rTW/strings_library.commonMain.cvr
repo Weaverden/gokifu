@@ -1,8 +1,12 @@
 version:0
+string|diag_back|6L+U5Zue
+string|diag_black_to_play|6buR5YWI
+string|diag_failed|54Sh5rOV6L6o6K2Y5qOL55uk
+string|diag_game_name|5bGA6Z2i
+string|diag_recognize|6L6o6K2Y
+string|diag_white_to_play|55m95YWI
 string|lib_black|6buR5pa5
 string|lib_change_filter|6KuL6K6K5pu056+p6YG45qKd5Lu2
-string|lib_cloud_delete_message|5LiL5qyh5ZCM5q2l5pmC77yM6YCZ5Lu95qOL6K2c5bCH5b6e5L2g55qEIFlhbmRleC5EaXNrIOWSjOWFtuS7luijnee9ruS4iuWIqumZpOOAgg==
-string|lib_cloud_delete_title|5ZCM5pmC5b6e6Zuy56uv5Yiq6Zmk5ZeO77yf
 string|lib_create|5bu656uL
 string|lib_delete_folder_blocked_message|6LOH5paZ5aS+44CMJTEkc+OAjeS4reWQq+aciSAlMiRz44CC54Sh5rOV5Yiq6Zmk4oCU4oCU6KuL5YWI56e75YuV5oiW5Yiq6Zmk5YW25Lit55qE5YWn5a6544CC
 string|lib_delete_folder_blocked_title|54Sh5rOV5Yiq6Zmk
@@ -13,7 +17,6 @@ string|lib_delete_game_title|5Yiq6Zmk5bCN5bGA77yf
 string|lib_delete|5Yiq6Zmk
 string|lib_empty_hint|5L2/55So5LiK5pa55oyJ6YiV5bu656uL56ys5LiA5YCL5bCN5bGA
 string|lib_empty|5bCa54Sh5YWn5a65
-string|lib_filter_count|56+p6YG4IMK3ICUxJGQ=
 string|lib_filter_no_data|54Sh6LOH5paZ5Y+v5L6b56+p6YG4
 string|lib_filter_player|5qOL5omL
 string|lib_filter_reset|6YeN6Kit
@@ -30,11 +33,14 @@ string|lib_games_count_filtered|5bCN5bGA77yIJTEkZO+8jyUyJGTvvIk=
 string|lib_games_header|5bCN5bGA
 string|lib_import_added|5bey5paw5aKe5bCN5bGA77yaJTEkZCDlgIvjgII=
 string|lib_import_already_exists|5bCN5bGA5bey5a2Y5Zyo
+string|lib_import_camera|5ouN54Wn6L6o6K2Y5bGA6Z2i
 string|lib_import_files|5Yyv5YWl5qqU5qGI
 string|lib_import_folder|5Yyv5YWl6LOH5paZ5aS+
 string|lib_import_more|4oCm4oCm6YKE5pyJICUxJGQg5YCL
+string|lib_import_position|5b6e5ZyW54mH6K2Y5Yil5bGA6Z2i
 string|lib_import_sgf|5Yyv5YWlIFNHRg==
 string|lib_import_skipped|Cgrlt7LnlaXpgY7vvIjlt7LlrZjlnKjvvIzliY0gNTAg5omL55u456ym77yJ4oCU4oCUJTEkZCDlgIvvvJoK
+string|lib_import_title|5Yyv5YWl
 string|lib_loose_games|5pyq5YiG6aGe
 string|lib_move_here|5q2k6JmV
 string|lib_move_to_folder_title|5bCH44CMJTEkc+OAjeenu+iHs+izh+aWmeWkvg==
@@ -58,6 +64,5 @@ string|lib_round|56ysICUxJHMg6Lyq
 string|lib_sort_date|5pel5pyf
 string|lib_sort_name|5ZCN56ix
 string|lib_table|56ysICUxJHMg5qGM
-string|lib_title|5qOL6K2c5bqr
 string|lib_tournaments_header|6LO95LqL
 string|lib_white|55m95pa5

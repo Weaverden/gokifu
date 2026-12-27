@@ -1,8 +1,12 @@
 version:0
+string|diag_back|Vm9sdGFy
+string|diag_black_to_play|UHJldGFzIGpvZ2Ft
+string|diag_failed|TsOjbyBmb2kgcG9zc8OtdmVsIHJlY29uaGVjZXIgbyB0YWJ1bGVpcm8=
+string|diag_game_name|UG9zacOnw6Nv
+string|diag_recognize|UmVjb25oZWNlcg==
+string|diag_white_to_play|QnJhbmNhcyBqb2dhbQ==
 string|lib_black|UHJldGFz
 string|lib_change_filter|QWx0ZXJlIG8gZmlsdHJv
-string|lib_cloud_delete_message|QSBwYXJ0aWRhIHNlcsOhIHJlbW92aWRhIGRvIHNldSBZYW5kZXguRGlzayBlIGRvcyBzZXVzIG91dHJvcyBkaXNwb3NpdGl2b3MgbmEgcHLDs3hpbWEgc2luY3Jvbml6YcOnw6NvLg==
-string|lib_cloud_delete_title|RXhjbHVpciB0YW1iw6ltIGRhIG51dmVtPw==
 string|lib_create|Q3JpYXI=
 string|lib_delete_folder_blocked_message|QSBwYXN0YSDigJwlMSRz4oCdIGNvbnTDqW0gJTIkcy4gTsOjbyDDqSBwb3Nzw612ZWwgZXhjbHVpciDigJQgbW92YSBvdSBleGNsdWEgbyBjb250ZcO6ZG8gcHJpbWVpcm8u
 string|lib_delete_folder_blocked_title|TsOjbyDDqSBwb3Nzw612ZWwgZXhjbHVpcg==
@@ -13,7 +17,6 @@ string|lib_delete_game_title|RXhjbHVpciBwYXJ0aWRhPw==
 string|lib_delete|RXhjbHVpcg==
 string|lib_empty_hint|Q3JpZSBzdWEgcHJpbWVpcmEgcGFydGlkYSBjb20gbyBib3TDo28gYWNpbWE=
 string|lib_empty|TmFkYSBwb3IgYXF1aSBhaW5kYQ==
-string|lib_filter_count|RmlsdHJvIMK3ICUxJGQ=
 string|lib_filter_no_data|TmVuaHVtIGRhZG8gcGFyYSBmaWx0cmFy
 string|lib_filter_player|Sm9nYWRvcg==
 string|lib_filter_reset|UmVkZWZpbmly
@@ -30,11 +33,14 @@ string|lib_games_count_filtered|UGFydGlkYXMgKCUxJGQgZGUgJTIkZCk=
 string|lib_games_header|UGFydGlkYXM=
 string|lib_import_added|UGFydGlkYXMgYWRpY2lvbmFkYXM6ICUxJGQu
 string|lib_import_already_exists|QSBwYXJ0aWRhIGrDoSBleGlzdGU=
+string|lib_import_camera|UG9zacOnw6NvIHBlbGEgY8OibWVyYQ==
 string|lib_import_files|SW1wb3J0YXIgYXJxdWl2b3M=
 string|lib_import_folder|SW1wb3J0YXIgcGFzdGE=
 string|lib_import_more|4oCmbWFpcyAlMSRk
+string|lib_import_position|UG9zacOnw6NvIGEgcGFydGlyIGRlIGltYWdlbQ==
 string|lib_import_sgf|SW1wb3J0YXIgU0dG
 string|lib_import_skipped|CgpJZ25vcmFkYXMgKGrDoSBleGlzdGVtLCBhcyBwcmltZWlyYXMgNTAgam9nYWRhcyBjb2luY2lkZW0pIOKAlCAlMSRkOgo=
+string|lib_import_title|SW1wb3J0YXI=
 string|lib_loose_games|U2VtIHBhc3Rh
 string|lib_move_here|YXF1aQ==
 string|lib_move_to_folder_title|TW92ZXIg4oCcJTEkc+KAnSBwYXJhIGEgcGFzdGE=
@@ -58,6 +64,5 @@ string|lib_round|cm9kYWRhICUxJHM=
 string|lib_sort_date|RGF0YQ==
 string|lib_sort_name|Tm9tZQ==
 string|lib_table|bWVzYSAlMSRz
-string|lib_title|QmlibGlvdGVjYQ==
 string|lib_tournaments_header|VG9ybmVpb3M=
 string|lib_white|QnJhbmNhcw==

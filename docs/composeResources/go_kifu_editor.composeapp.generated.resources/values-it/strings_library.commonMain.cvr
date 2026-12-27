@@ -1,8 +1,12 @@
 version:0
+string|diag_back|SW5kaWV0cm8=
+string|diag_black_to_play|TXVvdmUgaWwgbmVybw==
+string|diag_failed|SW1wb3NzaWJpbGUgcmljb25vc2NlcmUgaWwgZ29iYW4=
+string|diag_game_name|UG9zaXppb25l
+string|diag_recognize|Umljb25vc2Np
+string|diag_white_to_play|TXVvdmUgaWwgYmlhbmNv
 string|lib_black|TmVybw==
 string|lib_change_filter|TW9kaWZpY2EgaWwgZmlsdHJv
-string|lib_cloud_delete_message|TGEgcGFydGl0YSB2ZXJyw6Agcmltb3NzYSBkYWwgdHVvIFlhbmRleC5EaXNrIGUgZGFnbGkgYWx0cmkgdHVvaSBkaXNwb3NpdGl2aSBhbGxhIHByb3NzaW1hIHNpbmNyb25penphemlvbmUu
-string|lib_cloud_delete_title|RWxpbWluYXJlIGFuY2hlIGRhbCBjbG91ZD8=
 string|lib_create|Q3JlYQ==
 string|lib_delete_folder_blocked_message|TGEgY2FydGVsbGEg4oCcJTEkc+KAnSBjb250aWVuZSAlMiRzLiBJbXBvc3NpYmlsZSBlbGltaW5hcmUg4oCUIHNwb3N0YSBvIGVsaW1pbmEgcHJpbWEgaWwgY29udGVudXRvLg==
 string|lib_delete_folder_blocked_title|SW1wb3NzaWJpbGUgZWxpbWluYXJl
@@ -13,7 +17,6 @@ string|lib_delete_game_title|RWxpbWluYXJlIGxhIHBhcnRpdGE/
 string|lib_delete|RWxpbWluYQ==
 string|lib_empty_hint|Q3JlYSBsYSB0dWEgcHJpbWEgcGFydGl0YSBjb24gaWwgcHVsc2FudGUgcXVpIHNvcHJh
 string|lib_empty|QW5jb3JhIHZ1b3Rv
-string|lib_filter_count|RmlsdHJvIMK3ICUxJGQ=
 string|lib_filter_no_data|TmVzc3VuIGRhdG8gZGEgZmlsdHJhcmU=
 string|lib_filter_player|R2lvY2F0b3Jl
 string|lib_filter_reset|UmVpbXBvc3Rh
@@ -30,11 +33,14 @@ string|lib_games_count_filtered|UGFydGl0ZSAoJTEkZCBkaSAlMiRkKQ==
 string|lib_games_header|UGFydGl0ZQ==
 string|lib_import_added|UGFydGl0ZSBhZ2dpdW50ZTogJTEkZC4=
 string|lib_import_already_exists|UGFydGl0YSBnacOgIGVzaXN0ZW50ZQ==
+string|lib_import_camera|UG9zaXppb25lIGRhIGZvdG9jYW1lcmE=
 string|lib_import_files|SW1wb3J0YSBmaWxl
 string|lib_import_folder|SW1wb3J0YSBjYXJ0ZWxsYQ==
 string|lib_import_more|4oCmYWx0cmkgJTEkZA==
+string|lib_import_position|UG9zaXppb25lIGRhIGltbWFnaW5l
 string|lib_import_sgf|SW1wb3J0YSBTR0Y=
 string|lib_import_skipped|CgpTYWx0YXRlIChnacOgIHByZXNlbnRpLCBwcmltZSA1MCBtb3NzZSBjb2luY2lkZW50aSkg4oCUICUxJGQ6Cg==
+string|lib_import_title|SW1wb3J0YQ==
 string|lib_loose_games|U2VuemEgY2FydGVsbGE=
 string|lib_move_here|cXVp
 string|lib_move_to_folder_title|U3Bvc3RhIOKAnCUxJHPigJ0gbmVsbGEgY2FydGVsbGE=
@@ -58,6 +64,5 @@ string|lib_round|dHVybm8gJTEkcw==
 string|lib_sort_date|RGF0YQ==
 string|lib_sort_name|Tm9tZQ==
 string|lib_table|dGF2b2xvICUxJHM=
-string|lib_title|TGlicmVyaWE=
 string|lib_tournaments_header|VG9ybmVp
 string|lib_white|QmlhbmNv
