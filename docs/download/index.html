@@ -53,8 +53,18 @@
   <p class="lead">Запись и разбор партий го: на компьютере, на телефоне и прямо в браузере.</p>
 
   <div class="card">
-    <h2>Компьютер · Windows</h2>
-    <p>Установщик с ярлыком и обновлением по кнопке внутри программы.</p>
+    <h2>Адзи Кифу · Windows</h2>
+    <p>Новая программа для своих партий: архив, разбор с KataGo, статистика и повторение ошибок. Ставится рядом с Go Kifu.</p>
+    <div class="row">
+      <a class="btn" id="adzi-link" href="https://github.com/Weaverden/gokifu/releases/download/adzi-v1_1_0/AdziKifu-setup.exe">Скачать установщик</a>
+    </div>
+    <div class="meta" id="adzi-meta">версия уточняется…</div>
+    <div class="meta">Не скачивается? <a id="adzi-alt" href="https://gokifu.vercel.app/api/ydisk?url=https%3A%2F%2Fgithub.com%2FWeaverden%2Fgokifu%2Freleases%2Fdownload%2Fadzi-v1_1_0%2FAdziKifu-setup.exe">Запасная ссылка</a></div>
+  </div>
+
+  <div class="card">
+    <h2>Go Kifu · Windows</h2>
+    <p>Прежняя программа: кроме архива и разбора, в ней есть джосеки, фусеки, тренировка, книги, онлайн и партии Про.</p>
     <div class="row">
       <a class="btn" id="pc-link" href="https://github.com/Weaverden/gokifu/releases/download/v1.10.0/GoKifu-setup.exe">Скачать установщик</a>
     </div>
@@ -91,8 +101,8 @@
 </div>
 
 <script>
-// Заполняем версии и прямые ссылки из списка выпусков. Для ПК берём первый выпуск с файлом .exe,
-// для телефона — первый с .apk: у них разная нумерация и разные потоки меток.
+// Заполняем версии и прямые ссылки из списка выпусков. Программы для ПК различаем по имени установщика:
+// «первый .exe» подставлял Адзи Кифу вместо Go Kifu. Для телефона — первый выпуск с .apk.
 (async () => {
   // Два канала (26.09.2026): основная кнопка — GitHub напрямую, строка под ней — наш посредник на
   // Vercel. 28.08.2026 файлы GitHub в России не открывались, и всё шло через посредник; 26.09 —
@@ -105,20 +115,23 @@
     document.getElementById(linkId).href = asset.browser_download_url;
     document.getElementById(linkId.replace("-link", "-alt")).href = PROXY + encodeURIComponent(asset.browser_download_url);
     document.getElementById(metaId).textContent =
-      label + " " + release.tag_name.replace(/^(android-)?v?/, "") + " · " + size(asset.size) + " · " + when(release.published_at);
+      label + " " + release.tag_name.replace(/^([a-z]+-)?v?/, "").replace(/_/g, ".") + " · " + size(asset.size) + " · " + when(release.published_at);
   };
   try {
-    const r = await fetch("https://api.github.com/repos/Weaverden/gokifu/releases?per_page=20");
+    const r = await fetch("https://api.github.com/repos/Weaverden/gokifu/releases?per_page=100");
     if (!r.ok) throw new Error(r.status);
     const releases = await r.json();
-    const find = (ext) => {
+    const find = (ending) => {
       for (const rel of releases) {
-        const a = (rel.assets || []).find((x) => x.name.toLowerCase().endsWith(ext));
+        const a = (rel.assets || []).find((x) => x.name.toLowerCase().endsWith(ending));
         if (a) return [rel, a];
       }
       return null;
     };
-    const pc = find(".exe");
+    const adzi = find("adzikifu-setup.exe");
+    if (adzi) fill(adzi[0], adzi[1], "adzi-link", "adzi-meta", "версия");
+    else document.getElementById("adzi-meta").textContent = "";
+    const pc = find("gokifu-setup.exe");
     if (pc) fill(pc[0], pc[1], "pc-link", "pc-meta", "версия");
     else document.getElementById("pc-meta").textContent = "";
     const apk = find(".apk");
@@ -126,7 +139,7 @@
     else document.getElementById("apk-meta").textContent = "";
   } catch (e) {
     // Не беда: кнопки и без этого ведут на страницы выпусков.
-    for (const id of ["pc-meta", "apk-meta"]) document.getElementById(id).textContent = "";
+    for (const id of ["adzi-meta", "pc-meta", "apk-meta"]) document.getElementById(id).textContent = "";
   }
 })();
 </script>
